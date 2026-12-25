@@ -37,5 +37,10 @@
 			color: var(--color-1);
 			background: var(--color-3);
 		}
+
+		&:enabled:focus {
+			color: var(--color-1);
+			background: var(--color-4);
+		}
 	}
 </style>

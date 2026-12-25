@@ -31,7 +31,7 @@
 </script>
 
 <input
-	class="mono-input"
+	{...attr}
 	type="text"
 	bind:value
 	class:mono-vmargin={vmargin}

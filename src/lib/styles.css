@@ -24,9 +24,10 @@
 	--border-blur: 1px solid var(--color-2);
 
 	/* Spacing */
-	--space-05: 0.5rem;
+	--space-0_5: 0.5rem;
 	--space-1: 1rem;
 	--space-2: 2rem;
+	--space-2_5: 2.5rem;
 
 	/* Font family */
 	--font-family-nunito: Nunito, sans-serif, Helvetica, Verdana;

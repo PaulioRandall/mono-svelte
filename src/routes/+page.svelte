@@ -11,10 +11,14 @@
 		Paragraph,
 		Button,
 		TextInput,
+		TextArea,
+		Select,
 	} from '#'
 
 	let buttonToggle = $state(false)
 	let textValue = $state('')
+	let textareaValue = $state('')
+	let dropdownOption = $state(null)
 
 	function buttonLeft() {
 		buttonToggle = true
@@ -49,7 +53,23 @@
 		</Row>
 		<Row hgap>
 			<TextInput bind:value={textValue} />
-			<Paragraph hmargin>{textValue}</Paragraph>
+			<Paragraph>{textValue}</Paragraph>
+		</Row>
+		<Row hgap>
+			<TextArea bind:value={textareaValue} />
+			<Paragraph>{textareaValue}</Paragraph>
+		</Row>
+		<Row hgap>
+			<Select
+				bind:option={dropdownOption}
+				options={[
+					{ label: 'Alice', value: 'alice' },
+					{ label: 'Bob', value: 'bob' },
+					{ label: 'Charlie', value: 'charlie' },
+				]} />
+			<Paragraph>
+				{dropdownOption?.label}: {dropdownOption?.value}
+			</Paragraph>
 		</Row>
 	</Col>
 </Page>

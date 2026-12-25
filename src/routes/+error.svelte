@@ -5,7 +5,7 @@
 <main>
 	<h1>{$page.status}</h1>
 	<p class="center">
-		{$page.error.message}
+		{$page.error?.message}
 	</p>
 </main>
 
