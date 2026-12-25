@@ -1,15 +1,18 @@
 <script>
-	import './styles.css'
+	import Element from './Element.svelte'
 
-	let { children, margin, ...attr } = $props()
+	let {
+		children, //
+		...attr
+	} = $props()
 </script>
 
-<button {...attr} class:mono-margin={margin}>
+<Element {...attr} tag="button" class="mono-button">
 	{@render children?.()}
-</button>
+</Element>
 
 <style>
-	button {
+	:global(.mono-button) {
 		display: flex;
 		justify-content: center;
 		align-items: center;

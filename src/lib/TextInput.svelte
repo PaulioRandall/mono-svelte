@@ -1,28 +1,42 @@
 <script>
+	import InputElement from './InputElement.svelte'
+
 	let {
-		value = $bindable(''), //
-		grow,
-		border,
-		left,
-		right,
-		center,
-		justify,
+		children, //
+		value = $bindable(''),
+		tag,
+		vmargin,
+		hmargin,
+		margin,
+		vpad,
+		hpad,
+		pad,
+		vgap,
+		hgap,
+		gap,
+		flexGrow,
+		flexShrink,
+		flexWrap,
+		justifyBetween,
+		justifyAround,
+		justifyCenter,
+		justifyLeft,
+		justifyRight,
+		textLeft,
+		textRight,
+		textCenter,
+		textJustify,
+		textIndent,
+		border0,
+		border1,
+		...attr
 	} = $props()
 </script>
 
-<input
-	class="input"
-	type="text"
-	bind:value
-	class:mono-flex-grow={grow}
-	class:mono-border-1={border}
-	class:mono-text-align-left={left}
-	class:mono-text-align-right={right}
-	class:mono-text-align-center={center}
-	class:mono-text-align-justify={justify} />
+<InputElement {...attr} class="mono-input" type="text" bind:value />
 
 <style>
-	.input {
+	:global(.mono-input) {
 		margin: 0;
 		padding: 0 var(--space-05);
 		height: var(--space-2);

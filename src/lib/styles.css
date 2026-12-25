@@ -74,6 +74,10 @@ p {
 	flex-grow: 1;
 }
 
+.mono-flex-shrink {
+	flex-shrink: 1;
+}
+
 .mono-flex-wrap {
 	flex-wrap: wrap;
 }
@@ -148,6 +152,14 @@ p {
 
 .mono-text-align-justify {
 	text-align: justify;
+}
+
+.mono-text-indent {
+	text-indent: var(--space-2);
+}
+
+.mono-border-0 {
+	border: var(--border-0);
 }
 
 .mono-border-1 {

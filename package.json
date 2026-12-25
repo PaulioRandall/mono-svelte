@@ -20,7 +20,8 @@
 		"audit": "npm run build && cat ./ready-to-integrate.txt"
 	},
 	"imports": {
-		"#": "./src/lib"
+		"#": "./src/lib",
+		"#/*": "./src/lib/*"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "4.0.0",
