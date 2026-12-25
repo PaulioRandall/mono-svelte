@@ -18,13 +18,21 @@
 		padding: var(--space-1);
 		height: var(--space-2);
 		user-select: none;
-		cursor: pointer;
 
 		background: var(--color-2);
 
-		&:hover {
+		&:enabled {
+			box-shadow: 0 0 3px 2px var(--color-3);
+			cursor: pointer;
+		}
+
+		&:enabled:active {
+			box-shadow: inset 0 0 3px 2px var(--color-4);
+		}
+
+		&:enabled:hover {
 			color: var(--color-1);
-			background: var(--color-4);
+			background: var(--color-3);
 		}
 	}
 </style>

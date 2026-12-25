@@ -43,7 +43,8 @@
 	--font-size-5xl: clamp(3.58rem, calc(2.8rem + 3.86vw), 6.66rem);
 }
 
-* :before,
+*,
+:before,
 :after {
 	box-sizing: border-box;
 	border: var(--border-0);
@@ -52,6 +53,9 @@
 }
 
 body {
+	margin: 0;
+	padding: 0;
+
 	background: var(--color-1);
 	color: var(--color-5);
 	font-size: var(--font-size-md);

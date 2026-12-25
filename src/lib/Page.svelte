@@ -1,9 +1,20 @@
 <script>
-	let { children } = $props()
+	let {
+		children, //
+		vpad,
+		hpad,
+		pad,
+	} = $props()
 </script>
 
-<main class="mono-css-reset">
-	{@render children?.()}
+<main>
+	<div
+		class="content"
+		class:mono-vpad={vpad}
+		class:mono-hpad={hpad}
+		class:mono-pad={pad}>
+		{@render children?.()}
+	</div>
 </main>
 
 <style>
