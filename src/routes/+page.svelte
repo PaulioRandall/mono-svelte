@@ -1,8 +1,8 @@
 <script>
 	import '#/styles.css'
 	import {
-		Page,
-		Col, //
+		Page, //
+		Col,
 		Row,
 		H1,
 		H2,
@@ -35,11 +35,11 @@
 </script>
 
 <Page>
-	<Col pad gap>
+	<Col pad1 gap1>
 		<H1>Heading 1</H1>
-		<H2 border1>Heading 2</H2>
+		<H2 border1 padLeft1>Heading 2</H2>
 		<H3>Heading 3</H3>
-		<H4 hpad>Heading 4</H4>
+		<H4>Heading 4</H4>
 		<Paragraph textIndent>
 			Dental plan, Lisa needs braces. Dental plan, Lisa needs braces. Dental
 			Plan. Lisa needs braces. Dental plan, Lisa needs braces. Dental Plan. Lisa
@@ -56,15 +56,15 @@
 			<Button onclick={buttonLeft} disabled={buttonToggle}>Left</Button>
 			<Button onclick={buttonRight} disabled={!buttonToggle}>Right</Button>
 		</Row>
-		<Row hgap>
+		<Row>
 			<TextInput bind:value={textInputValue} />
 			<Paragraph>{textInputValue}</Paragraph>
 		</Row>
-		<Row hgap>
+		<Row>
 			<TextArea bind:value={textareaValue} />
 			<Paragraph>{textareaValue}</Paragraph>
 		</Row>
-		<Row hgap>
+		<Row rowGap1>
 			<Select
 				bind:option={selectOption}
 				bind:value={selectValue}
@@ -78,7 +78,11 @@
 			</Paragraph>
 		</Row>
 		<Row justifyCenter>
-			<Image src="images/placeholder.svg" maxWidth2 maxHeight2 />
+			<Image
+				src="images/placeholder.svg"
+				height="200px"
+				maxViewWidth2
+				maxViewHeight2 />
 		</Row>
 		<Row>
 			<Video
@@ -86,10 +90,11 @@
 				src="videos/test-video.mp4"
 				type="video/mp4"
 				controls
-				minWidth2
-				maxWidth2
-				minheight2
-				maxHeight2 />
+				border1
+				minViewWidth2
+				maxViewWidth2
+				minViewHeight2
+				maxViewHeight2 />
 		</Row>
 	</Col>
 </Page>

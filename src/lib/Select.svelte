@@ -8,16 +8,58 @@
 		],
 		option = $bindable(options[0]),
 		value = $bindable(options[0].value),
-		tag,
-		vmargin,
-		hmargin,
-		margin,
-		vpad,
-		hpad,
-		pad,
-		vgap,
-		hgap,
-		gap,
+
+		// --- Width ---
+		width = undefined,
+		minWidth = undefined,
+		minViewWidth1,
+		minViewWidth2,
+		maxWidth = undefined,
+		maxViewWidth1,
+		maxViewWidth2,
+
+		// --- Height ---
+		height = undefined,
+		minHeight = undefined,
+		minViewHeight1,
+		minViewHeight2,
+		maxHeight = undefined,
+		maxViewHeight1,
+		maxViewHeight2,
+
+		// --- Margin ---
+		margin05,
+		margin1,
+		marginLeft05,
+		marginRigth05,
+		marginTop05,
+		marginBottom05,
+		marginLeft1,
+		marginRight1,
+		marginTop1,
+		marginBottom1,
+
+		// --- Padding ---
+		pad05,
+		pad1,
+		padLeft05,
+		padRigth05,
+		padTop05,
+		padBottom05,
+		padLeft1,
+		padRight1,
+		padTop1,
+		padBottom1,
+
+		// --- Gap ---
+		gap05,
+		gap1,
+		rowGap05,
+		rowGap1,
+		colGap05,
+		colGap1,
+
+		// --- Flex ---
 		flexGrow,
 		flexShrink,
 		flexWrap,
@@ -26,13 +68,26 @@
 		justifyCenter,
 		justifyLeft,
 		justifyRight,
+
+		// --- Text ---
 		textLeft,
 		textRight,
 		textCenter,
 		textJustify,
 		textIndent,
+
+		// --- Border ---
 		border0,
 		border1,
+
+		// --- Position ---
+		positionRelative,
+		positionAbsolute,
+		positionLeft = undefined,
+		positionRight = undefined,
+		positionTop = undefined,
+		positionBottom = undefined,
+
 		...attr
 	} = $props()
 
@@ -53,19 +108,49 @@
 </script>
 
 <select
-	{...attr}
-	class="mono-select"
 	{onchange}
 	bind:value
-	class:mono-vmargin={vmargin}
-	class:mono-hmargin={hmargin}
-	class:mono-margin={margin}
-	class:mono-vpad={vpad}
-	class:mono-hpad={hpad}
-	class:mono-pad={pad}
-	class:mono-vgap={vgap}
-	class:mono-hgap={hgap}
-	class:mono-gap={gap}
+	class="mono-select"
+	style:width
+	style:min-width={minWidth}
+	class:mono-min-view-width-1={minViewWidth1}
+	class:mono-min-view-width-2={minViewWidth2}
+	style:max-width={maxWidth}
+	class:mono-max-view-width-1={maxViewWidth1}
+	class:mono-max-view-width-2={maxViewWidth2}
+	style:height
+	style:min-height={minHeight}
+	class:mono-min-view-height-1={minViewHeight1}
+	class:mono-min-view-height-2={minViewHeight2}
+	style:max-height={maxHeight}
+	class:mono-max-view-height-1={maxViewHeight1}
+	class:mono-max-view-height-2={maxViewHeight2}
+	class:mono-margin-0_5={margin05}
+	class:mono-margin-1={margin1}
+	class:mono-margin-left-0_5={marginLeft05}
+	class:mono-margin-right-0_5={marginRigth05}
+	class:mono-margin-top-0_5={marginTop05}
+	class:mono-margin-bottom-0_5={marginBottom05}
+	class:mono-margin-left-1={marginLeft1}
+	class:mono-margin-right-1={marginRight1}
+	class:mono-margin-top-1={marginTop1}
+	class:mono-margin-bottom-1={marginBottom1}
+	class:mono-pad-0_5={pad05}
+	class:mono-pad-1={pad1}
+	class:mono-pad-left-0_5={padLeft05}
+	class:mono-pad-right-0_5={padRigth05}
+	class:mono-pad-top-0_5={padTop05}
+	class:mono-pad-bottom-0_5={padBottom05}
+	class:mono-pad-left-1={padLeft1}
+	class:mono-pad-right-1={padRight1}
+	class:mono-pad-top-1={padTop1}
+	class:mono-pad-bottom-1={padBottom1}
+	class:mono-gap-05={gap05}
+	class:mono-gap-1={gap1}
+	class:mono-gap-row-05={rowGap05}
+	class:mono-gap-row-1={rowGap1}
+	class:mono-gap-col-05={colGap05}
+	class:mono-gap-col-1={colGap1}
 	class:mono-flex-grow={flexGrow}
 	class:mono-flex-shrink={flexShrink}
 	class:mono-flex-wrap={flexWrap}
@@ -80,7 +165,14 @@
 	class:mono-text-align-justify={textJustify}
 	class:mono-text-indent={textIndent}
 	class:mono-border-0={border0}
-	class:mono-border-1={border1}>
+	class:mono-border-1={border1}
+	class:mono-position-relative={positionRelative}
+	class:mono-position-absolute={positionAbsolute}
+	style:left={positionLeft}
+	style:right={positionRight}
+	style:top={positionTop}
+	style:bottom={positionBottom}
+	{...attr}>
 	{#each options as { value, label }, i (value)}
 		<option class="mono-option" selected={i === 0} {value}>{label}</option>
 	{/each}

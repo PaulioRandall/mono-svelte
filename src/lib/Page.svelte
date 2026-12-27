@@ -1,20 +1,16 @@
 <script>
+	import Element from './Element.svelte'
+
 	let {
 		children, //
-		vpad,
-		hpad,
-		pad,
+		...attr
 	} = $props()
 </script>
 
 <main>
-	<div
-		class="content"
-		class:mono-vpad={vpad}
-		class:mono-hpad={hpad}
-		class:mono-pad={pad}>
+	<Element tag="div" class="content">
 		{@render children?.()}
-	</div>
+	</Element>
 </main>
 
 <style>
