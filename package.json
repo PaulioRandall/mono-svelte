@@ -23,6 +23,10 @@
 		"#": "./src/lib",
 		"#/*": "./src/lib/*"
 	},
+	"exports": {
+		".": "./src/lib/index.js",
+		"./*": "./src/lib/*"
+	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "4.0.0",
 		"@sveltejs/kit": "3.0.1",

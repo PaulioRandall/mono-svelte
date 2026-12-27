@@ -9,6 +9,9 @@ export { default as H3 } from './H3.svelte'
 export { default as H4 } from './H4.svelte'
 export { default as Paragraph } from './Paragraph.svelte'
 
+export { default as RowDivider } from './RowDivider.svelte'
+export { default as ColDivider } from './ColDivider.svelte'
+
 export { default as Button } from './Button.svelte'
 export { default as TextInput } from './TextInput.svelte'
 export { default as TextArea } from './TextArea.svelte'

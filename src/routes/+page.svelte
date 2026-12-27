@@ -16,9 +16,11 @@
 		MediaSvox,
 		Video,
 		Image,
+		RowDivider,
+		ColDivider,
 	} from '#'
 
-	let buttonToggle = $state(false)
+	let buttonToggle = $state(true)
 	let textInputValue = $state('')
 	let textareaValue = $state('')
 	let selectOption = $state(null)
@@ -37,30 +39,35 @@
 <Page>
 	<Col pad1 gap1>
 		<H1>Heading 1</H1>
-		<H2 border1 padLeft1>Heading 2</H2>
+		<H2>Heading 2</H2>
 		<H3>Heading 3</H3>
 		<H4>Heading 4</H4>
-		<Paragraph textIndent>
-			Dental plan, Lisa needs braces. Dental plan, Lisa needs braces. Dental
-			Plan. Lisa needs braces. Dental plan, Lisa needs braces. Dental Plan. Lisa
-			needs braces. Dental Plan. Lisa needs braces. Dental Plan. Lisa needs
-			braces.
-		</Paragraph>
-		<Paragraph>
-			Dental plan, Lisa needs braces. Dental plan, Lisa needs braces. Dental
-			Plan. Lisa needs braces. Dental plan, Lisa needs braces. Dental Plan. Lisa
-			needs braces. Dental Plan. Lisa needs braces. Dental Plan. Lisa needs
-			braces.
-		</Paragraph>
+		<RowDivider />
+		<Row>
+			<Paragraph textIndent>
+				Dental plan, Lisa needs braces. Dental plan, Lisa needs braces. Dental
+				Plan. Lisa needs braces. Dental plan, Lisa needs braces. Dental Plan.
+				Lisa needs braces. Dental Plan. Lisa needs braces. Dental Plan. Lisa
+				needs braces.
+			</Paragraph>
+			<ColDivider />
+			<Paragraph>
+				Dental plan, Lisa needs braces. Dental plan, Lisa needs braces. Dental
+				Plan. Lisa needs braces. Dental plan, Lisa needs braces. Dental Plan.
+				Lisa needs braces. Dental Plan. Lisa needs braces. Dental Plan. Lisa
+				needs braces.
+			</Paragraph>
+		</Row>
+		<RowDivider />
 		<Row justifyAround>
 			<Button onclick={buttonLeft} disabled={buttonToggle}>Left</Button>
 			<Button onclick={buttonRight} disabled={!buttonToggle}>Right</Button>
 		</Row>
-		<Row>
+		<Row rowGap1>
 			<TextInput bind:value={textInputValue} />
 			<Paragraph>{textInputValue}</Paragraph>
 		</Row>
-		<Row>
+		<Row rowGap1>
 			<TextArea bind:value={textareaValue} />
 			<Paragraph>{textareaValue}</Paragraph>
 		</Row>
@@ -77,6 +84,7 @@
 				{selectOption?.label}: {selectOption?.value}
 			</Paragraph>
 		</Row>
+		<RowDivider />
 		<Row justifyCenter>
 			<Image
 				src="images/placeholder.svg"
@@ -93,7 +101,6 @@
 				border1
 				minViewWidth2
 				maxViewWidth2
-				minViewHeight2
 				maxViewHeight2 />
 		</Row>
 	</Col>
