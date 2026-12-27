@@ -7,7 +7,7 @@
 	} = $props()
 </script>
 
-<Element {...attr} tag="div" class="mono-row">
+<Element tag="div" class="mono-row" {...attr}>
 	{@render children?.()}
 </Element>
 

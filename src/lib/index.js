@@ -13,3 +13,7 @@ export { default as Button } from './Button.svelte'
 export { default as TextInput } from './TextInput.svelte'
 export { default as TextArea } from './TextArea.svelte'
 export { default as Select } from './Select.svelte'
+
+export { default as MediaSvox } from './MediaSvox.svelte'
+export { default as Image } from './Image.svelte'
+export { default as Video } from './Video.svelte'

@@ -58,7 +58,8 @@
 	class:mono-text-align-justify={textJustify}
 	class:mono-text-indent={textIndent}
 	class:mono-border-0={border0}
-	class:mono-border-1={border1} />
+	class:mono-border-1={border1}>
+</textarea>
 
 <style>
 	:global(.mono-textarea) {

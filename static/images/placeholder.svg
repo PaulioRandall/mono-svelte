@@ -1,0 +1,135 @@
+<svg hyvector:checksum="1-7d27bbe81e610515"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:hyvector="https://www.hyvector.com/dtd"
+    width="512"
+    height="512"
+    viewBox="0 0 512 512"
+    >
+  <path
+    d="
+      M 16 16
+      h 480
+      v 480
+      h -480
+      z"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    hyvector:pathType="shape"
+    hyvector:shapeType="rectangle"
+    hyvector:x="0"
+    hyvector:y="0"
+    hyvector:width="100"
+    hyvector:height="100"
+    hyvector:cornerRounding="0"
+    hyvector:transform="translate(16, 16) scale(4.8, 4.8)"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    d="
+      M 128 128
+      h 256
+      v 256
+      h -256
+      z"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    hyvector:pathType="shape"
+    hyvector:shapeType="rectangle"
+    hyvector:x="0"
+    hyvector:y="0"
+    hyvector:width="100"
+    hyvector:height="100"
+    hyvector:cornerRounding="0"
+    hyvector:transform="translate(128, 128) scale(2.56, 2.56)"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    d="
+      M 16 16
+      l 112 112"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    hyvector:transform="translate(-100.96200273, -88.42349593) scale(1.77215156, 1.64705845)"
+    hyvector:d="M66 63.39999389648L129.200012207 131.4000091553"
+    hyvector:nodetypes="2c"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="
+      M 496 16
+      l -112 112"
+    hyvector:transform="translate(612.96200296, -88.42349568) rotate(180) scale(1.77215156, -1.64705845)"
+    hyvector:d="M66 63.39999389648L129.200012207 131.4000091553"
+    hyvector:nodetypes="2c"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="
+      M 496 496
+      l -112 -112"
+    hyvector:transform="translate(612.96200296, 600.42349541) rotate(-180) scale(1.77215156, 1.64705845)"
+    hyvector:d="M66 63.39999389648L129.200012207 131.4000091553"
+    hyvector:nodetypes="2c"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="
+      M 16 496
+      l 112 -112"
+    hyvector:transform="translate(-100.96200318, 600.42349568) scale(1.77215156, -1.64705845)"
+    hyvector:d="M66 63.39999389648L129.200012207 131.4000091553"
+    hyvector:nodetypes="2c"
+    fill="none"
+    stroke="#000000"
+    />
+  <path
+    d="
+      M 128 384
+      l 54.33 -150
+      l 31.16 101.59
+      l 24.77 -62.7
+      l 44.74 110.32
+      z"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    hyvector:transform="translate(-2.63142083, 6.8174938) scale(0.99871126, 0.99206341)"
+    hyvector:d="M130.799987793 380.1999969482L185.200012207 228.9999847412 216.4000244141 331.4000091553 241.200012207 268.1999969482 286 379.4000091553z"
+    hyvector:nodetypes="5c"
+    fill="#000000"
+    stroke="#000000"
+    />
+  <path
+    d="
+      M 363 194
+      A 44 44 0 0 1 319 238
+      A 44 44 0 0 1 275 194
+      A 44 44 0 0 1 319 150
+      A 44 44 0 0 1 363 194
+      Z"
+    hyvector:pathType="shape"
+    hyvector:shapeType="circle"
+    hyvector:cx="50"
+    hyvector:cy="50"
+    hyvector:r="50"
+    hyvector:transform="translate(275, 150) scale(0.87999985, 0.87999985)"
+    fill="#000000"
+    />
+</svg>

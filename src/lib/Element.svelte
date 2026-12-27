@@ -1,7 +1,24 @@
 <script>
+	const childless = ['img']
+
 	let {
 		children, //
 		tag,
+		height = undefined,
+		minHeight = undefined,
+		minHeight1,
+		minHeight2,
+		maxHeight = undefined,
+		maxHeight1,
+		maxHeight2,
+		width = undefined,
+		minWidth = undefined,
+		minWidth1,
+		minWidth2,
+		maxWidth = undefined,
+		maxWidth1,
+		maxWidth2,
+		// Flags
 		vmargin,
 		hmargin,
 		margin,
@@ -32,6 +49,20 @@
 
 <svelte:element
 	this={tag}
+	style:height
+	style:min-height={minHeight}
+	class:mono-min-height-1={minHeight1}
+	class:mono-min-height-2={minHeight2}
+	style:max-height={maxHeight}
+	class:mono-max-height-1={maxHeight1}
+	class:mono-max-height-2={maxHeight2}
+	style:width
+	style:min-width={minWidth}
+	class:mono-min-width-1={minWidth1}
+	class:mono-min-width-2={minWidth2}
+	style:max-width={maxWidth}
+	class:mono-max-width-1={maxWidth1}
+	class:mono-max-width-2={maxWidth2}
 	class:mono-vmargin={vmargin}
 	class:mono-hmargin={hmargin}
 	class:mono-margin={margin}
@@ -57,7 +88,9 @@
 	class:mono-border-0={border0}
 	class:mono-border-1={border1}
 	{...attr}>
-	{@render children?.()}
+	{#if !childless.includes(tag)}
+		{@render children?.()}
+	{/if}
 </svelte:element>
 
 <style>
