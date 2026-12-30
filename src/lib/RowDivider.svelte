@@ -14,7 +14,8 @@
 	class:border-color-light-grey={lightGrey}
 	class:border-color-grey={grey}
 	class:border-color-dark-grey={darkGrey}
-	class:border-color-black={black} />
+	class:border-color-black={black}>
+</div>
 
 <style>
 	.mono-row-divider {

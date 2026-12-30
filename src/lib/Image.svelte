@@ -8,4 +8,4 @@
 	} = $props()
 </script>
 
-<Element {...attr} tag="img" {src} {alt} class="mono-img" />
+<Element {...attr} tag="img" {src} {alt} />
