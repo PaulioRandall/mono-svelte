@@ -195,6 +195,10 @@ body {
 	justify-content: space-around;
 }
 
+.mono-justify-space-evenly {
+	justify-content: space-evenly;
+}
+
 .mono-justify-center {
 	justify-content: center;
 }
@@ -205,6 +209,24 @@ body {
 
 .mono-justify-right {
 	justify-content: flex-end;
+}
+
+/* --- Align --- */
+
+.mono-align-baseline {
+	align-items: baseline;
+}
+
+.mono-align-center {
+	align-items: center;
+}
+
+.mono-align-left {
+	align-items: flex-start;
+}
+
+.mono-align-right {
+	align-items: flex-end;
 }
 
 /* --- Text align --- */

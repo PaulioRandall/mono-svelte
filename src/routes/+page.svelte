@@ -85,10 +85,15 @@
 			</Paragraph>
 		</Row>
 		<RowDivider />
-		<Row justifyCenter>
+		<Row alignRight flexWrap>
 			<Image
 				src="images/placeholder.svg"
 				height="200px"
+				maxViewWidth2
+				maxViewHeight2 />
+			<Image
+				src="images/placeholder.svg"
+				height="300px"
 				maxViewWidth2
 				maxViewHeight2 />
 		</Row>

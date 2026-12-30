@@ -61,9 +61,14 @@
 		flexWrap,
 		justifyBetween,
 		justifyAround,
+		justifyEvenly,
 		justifyCenter,
 		justifyLeft,
 		justifyRight,
+		alignBaseline,
+		alignCenter,
+		alignLeft,
+		alignRight,
 
 		// --- Text ---
 		textLeft,
@@ -135,9 +140,14 @@
 	class:mono-flex-wrap={flexWrap}
 	class:mono-justify-space-between={justifyBetween}
 	class:mono-justify-space-around={justifyAround}
+	class:mono-justify-space-evenly={justifyEvenly}
 	class:mono-justify-center={justifyCenter}
 	class:mono-justify-left={justifyLeft}
 	class:mono-justify-right={justifyRight}
+	class:mono-align-baseline={alignBaseline}
+	class:mono-align-center={alignCenter}
+	class:mono-align-left={alignLeft}
+	class:mono-align-right={alignRight}
 	class:mono-text-align-left={textLeft}
 	class:mono-text-align-right={textRight}
 	class:mono-text-align-center={textCenter}
