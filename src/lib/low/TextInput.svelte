@@ -2,15 +2,12 @@
 	import styler from '../styler.js'
 
 	let { value = $bindable(), ...attr } = $props()
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, 'mono-elem-text-input') //
+	)
 </script>
 
-<input
-	class={classes}
-	style={styles}
-	{...unknown}
-	bind:value
-	class:mono-elem-text-input={true} />
+<input class={classes} style={styles} {...unknown} bind:value />
 
 <style>
 	.mono-elem-text-input {

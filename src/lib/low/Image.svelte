@@ -2,29 +2,25 @@
 	import styler from '../styler.js'
 
 	let {
-		src, //
-		alt = undefined,
-		fill,
+		fill, //
 		contain,
 		cover,
 		scaleDown,
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, {
+			'mono-elem-image': true,
+			'mono-elem-image-fill': fill,
+			'mono-elem-image-cover': cover,
+			'mono-elem-image-contain': contain,
+			'mono-elem-image-scale-down': scaleDown,
+		})
+	)
 </script>
 
-<img
-	{src}
-	{alt}
-	class={classes}
-	style={styles}
-	class:mono-elem-image={true}
-	class:mono-elem-image-fill={fill}
-	class:mono-elem-image-cover={cover}
-	class:mono-elem-image-contain={contain}
-	class:mono-elem-image-scale-down={scaleDown}
-	{...unknown} />
+<img class={classes} style={styles} {...unknown} />
 
 <style>
 	.mono-elem-image {

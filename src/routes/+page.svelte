@@ -1,6 +1,6 @@
 <script>
 	import {
-		Box,
+		Box, //
 		Divider,
 		H1,
 		H2,
@@ -9,11 +9,12 @@
 		P,
 		Button,
 		TextInput,
-		TextArea,
+		Textarea,
 		Select,
 		MediaSvox,
 		Video,
 		Image,
+		Overlay,
 	} from '#'
 
 	let buttonToggle = $state(true)
@@ -67,7 +68,7 @@
 				<P>{textInputValue}</P>
 			</Box>
 			<Box gapX1>
-				<TextArea bind:value={textareaValue} />
+				<Textarea bind:value={textareaValue} />
 				<P>{textareaValue}</P>
 			</Box>
 			<Box gapX1>
@@ -85,7 +86,7 @@
 			</Box>
 		</Box>
 		<Divider row margin1 />
-		<Box alignRight flexWrap>
+		<Box alignRight wrap>
 			<Image
 				src="images/placeholder.svg"
 				height="200px"
@@ -109,4 +110,7 @@
 				maxViewHeight2 />
 		</Box>
 	</Box>
+	<Overlay right0>
+		<Box absolute right2 top2 pad1 bg4 textColor1 border1>Overlay</Box>
+	</Overlay>
 </main>

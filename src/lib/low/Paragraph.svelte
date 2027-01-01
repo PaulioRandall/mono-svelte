@@ -6,7 +6,9 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr) //
+	)
 </script>
 
 <p class={classes} style={styles} {...unknown}>

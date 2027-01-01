@@ -10,7 +10,7 @@ export default function (props, ...customClasses) {
 	classes.push(...customClasses)
 
 	return {
-		classes: classes.join(' '),
+		classes: classes,
 		styles: mapStylesToCSS(styles),
 		unknown: unknown,
 	}
@@ -349,16 +349,35 @@ function applyProp(classes, styles, unknown, name, value) {
 			return classes.push('mono-position-relative')
 		case 'absolute':
 			return classes.push('mono-position-absolute')
-		case 'left0':
-			return classes.push('mono-position-left')
-		case 'right0':
-			return classes.push('mono-position-right')
-		case 'top0':
-			return classes.push('mono-position-top')
-		case 'bottom0':
-			return classes.push('mono-position-bottom')
-		case 'center0':
+		case 'mid':
 			return classes.push('mono-position-center')
+
+		case 'left0':
+			return classes.push('mono-position-left-0')
+		case 'right0':
+			return classes.push('mono-position-right-0')
+		case 'top0':
+			return classes.push('mono-position-top-0')
+		case 'bottom0':
+			return classes.push('mono-position-bottom-0')
+
+		case 'left1':
+			return classes.push('mono-position-left-1')
+		case 'right1':
+			return classes.push('mono-position-right-1')
+		case 'top1':
+			return classes.push('mono-position-top-1')
+		case 'bottom1':
+			return classes.push('mono-position-bottom-1')
+
+		case 'left2':
+			return classes.push('mono-position-left-2')
+		case 'right2':
+			return classes.push('mono-position-right-2')
+		case 'top2':
+			return classes.push('mono-position-top-2')
+		case 'bottom2':
+			return classes.push('mono-position-bottom-2')
 
 		// --- Align Text ---
 		case 'textLeft':
@@ -372,6 +391,18 @@ function applyProp(classes, styles, unknown, name, value) {
 		case 'textIndent':
 			return classes.push('mono-text-indent')
 
+		// --- Text Color ---
+		case 'textColor1':
+			return classes.push('mono-text-color-1')
+		case 'textColor2':
+			return classes.push('mono-text-color-2')
+		case 'textColor3':
+			return classes.push('mono-text-color-3')
+		case 'textColor4':
+			return classes.push('mono-text-color-4')
+		case 'textColor5':
+			return classes.push('mono-text-color-5')
+
 		// --- Border ---
 		case 'border0':
 			return classes.push('mono-border-0')
@@ -383,6 +414,22 @@ function applyProp(classes, styles, unknown, name, value) {
 			return classes.push('mono-box-shadow-0')
 		case 'boxShadow1':
 			return classes.push('mono-box-shadow-1')
+
+		// --- Background ---
+		case 'bgNone':
+			return classes.push('mono-background-none')
+		case 'bg0':
+			return classes.push('mono-background-0')
+		case 'bg1':
+			return classes.push('mono-background-1')
+		case 'bg2':
+			return classes.push('mono-background-2')
+		case 'bg3':
+			return classes.push('mono-background-3')
+		case 'bg4':
+			return classes.push('mono-background-4')
+		case 'bg5':
+			return classes.push('mono-background-5')
 
 		// --- Fit Box --- (100%)
 

@@ -2,16 +2,13 @@
 	import styler from '../styler.js'
 
 	let { value = $bindable(''), ...attr } = $props()
-
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, 'mono-elem-textarea') //
+	)
 </script>
 
-<textarea
-	class={classes}
-	style={styles}
-	{...unknown}
-	bind:value
-	class:mono-elem-textarea={true} />
+<textarea class={classes} style={styles} rows="1" {...unknown} bind:value
+></textarea>
 
 <style>
 	.mono-elem-textarea {

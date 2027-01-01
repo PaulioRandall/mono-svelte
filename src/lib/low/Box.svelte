@@ -8,16 +8,16 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, {
+			'mono-elem-box': true,
+			'mono-elem-box-row': row,
+			'mono-elem-box-col': col,
+		})
+	)
 </script>
 
-<div
-	class={classes}
-	style={styles}
-	{...unknown}
-	class:mono-elem-box={true}
-	class:mono-elem-box-row={row}
-	class:mono-elem-box-col={col}>
+<div class={classes} style={styles} {...unknown}>
 	{@render children?.()}
 </div>
 

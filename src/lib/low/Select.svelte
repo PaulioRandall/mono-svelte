@@ -13,7 +13,9 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, 'mono-elem-select') //
+	)
 
 	setOption(value)
 
@@ -31,13 +33,7 @@
 	}
 </script>
 
-<select
-	class={classes}
-	style={styles}
-	{...unknown}
-	{onchange}
-	bind:value
-	class:mono-elem-select={true}>
+<select class={classes} style={styles} {...unknown} {onchange} bind:value>
 	{#each options as { value, label }, i (value)}
 		<option class="mono-elem-option" selected={i === 0} {value}>{label}</option>
 	{/each}

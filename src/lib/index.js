@@ -12,7 +12,9 @@ export { default as Video } from './low/Video.svelte'
 
 export { default as Button } from './low/Button.svelte'
 export { default as TextInput } from './low/TextInput.svelte'
-export { default as TextArea } from './low/TextArea.svelte'
+export { default as Textarea } from './low/Textarea.svelte'
 export { default as Select } from './low/Select.svelte'
+
+export { default as Overlay } from './mid/Overlay.svelte'
 
 export { default as MediaSvox } from './svox/MediaSvox.svelte.js'

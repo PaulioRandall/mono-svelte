@@ -5,23 +5,21 @@
 	let {
 		src, //
 		type = '',
-		svox = $bindable(),
+		svox = $bindable(new MediaSvox()),
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
-
-	if (!svox) {
-		svox = new MediaSvox()
-	}
+	let { classes, styles, unknown } = $derived(
+		styler(attr) //
+	)
 
 	function setSvox(node) {
-		svox.setElement(node.parentNode)
-		return svox.unsetElement
+		svox?.setElement(node.parentNode)
+		return () => svox?.unsetElement()
 	}
 </script>
 
 <video class={classes} style={styles} {...unknown}>
-	<source {src} {type} use:setSvox />
+	<source {src} {type} {@attach setSvox} />
 	Unsupported video format '{type}'.
 </video>

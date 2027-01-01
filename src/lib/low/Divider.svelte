@@ -13,22 +13,20 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, {
+			'mono-elem-divider-row': row && !col,
+			'mono-elem-divider-col': col,
+			'mono-elem-divider-white': white,
+			'mono-elem-divider-light-grey': lightGrey,
+			'mono-elem-divider-grey': grey,
+			'mono-elem-divider-dark-grey': darkGrey,
+			'mono-elem-divider-black': black,
+		})
+	)
 </script>
 
-<div
-	class={classes}
-	style={styles}
-	{...unknown}
-	class:mono-elem-divider-row={row && !col}
-	class:mono-elem-divider-col={col}
-	class:mono-elem-divider-white={white}
-	class:mono-elem-divider-light-grey={lightGrey}
-	class:mono-elem-divider-grey={grey}
-	class:mono-elem-divider-dark-grey={darkGrey}
-	class:mono-elem-divider-black={black}>
-	&nbsp;
-</div>
+<div class={classes} style={styles} {...unknown}>&nbsp;</div>
 
 <style>
 	.mono-elem-divider-row {

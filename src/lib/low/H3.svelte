@@ -6,10 +6,12 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, 'mono--elem-h3') //
+	)
 </script>
 
-<h3 class={classes} style={styles} {...unknown} class:mono--elem-h3={true}>
+<h3 class={classes} style={styles} {...unknown}>
 	{@render children?.()}
 </h3>
 

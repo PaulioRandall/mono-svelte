@@ -6,14 +6,12 @@
 		...attr
 	} = $props()
 
-	let { classes, styles, unknown } = $derived(styler(attr))
+	let { classes, styles, unknown } = $derived(
+		styler(attr, 'mono-elem-button') //
+	)
 </script>
 
-<button
-	class={classes}
-	style={styles}
-	{...unknown}
-	class:mono-elem-button={true}>
+<button class={classes} style={styles} {...unknown}>
 	{@render children?.()}
 </button>
 
