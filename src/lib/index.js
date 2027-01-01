@@ -16,5 +16,6 @@ export { default as Textarea } from './low/Textarea.svelte'
 export { default as Select } from './low/Select.svelte'
 
 export { default as Overlay } from './mid/Overlay.svelte'
+export { default as SidebarPage } from './layout/SidebarPage.svelte'
 
 export { default as MediaSvox } from './svox/MediaSvox.svelte.js'

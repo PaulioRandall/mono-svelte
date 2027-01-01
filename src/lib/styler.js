@@ -283,9 +283,9 @@ function applyProp(classes, styles, unknown, name, value) {
 				'mono-gap-col-0_5'
 			)
 		case 'gapX0_5':
-			return classes.push('mono-gap-row-0_5')
-		case 'gapY0_5':
 			return classes.push('mono-gap-col-0_5')
+		case 'gapY0_5':
+			return classes.push('mono-gap-row-0_5')
 
 		case 'gap1':
 			return classes.push(
@@ -293,9 +293,9 @@ function applyProp(classes, styles, unknown, name, value) {
 				'mono-gap-col-1'
 			)
 		case 'gapX1':
-			return classes.push('mono-gap-row-1')
-		case 'gapY1':
 			return classes.push('mono-gap-col-1')
+		case 'gapY1':
+			return classes.push('mono-gap-row-1')
 
 		case 'gap2':
 			return classes.push(
@@ -303,9 +303,9 @@ function applyProp(classes, styles, unknown, name, value) {
 				'mono-gap-col-2'
 			)
 		case 'gapX2':
-			return classes.push('mono-gap-row-2')
-		case 'gapY2':
 			return classes.push('mono-gap-col-2')
+		case 'gapY2':
+			return classes.push('mono-gap-row-2')
 
 		// --- Flex ---
 		case 'grow':
@@ -432,6 +432,15 @@ function applyProp(classes, styles, unknown, name, value) {
 			return classes.push('mono-background-5')
 
 		// --- Fit Box --- (100%)
+		case 'fitBox':
+			return classes.push(
+				'mono-width-percent-100', //
+				'mono-height-percent-100'
+			)
+		case 'fitWidth':
+			return classes.push('mono-width-percent-100')
+		case 'fitHeight':
+			return classes.push('mono-height-percent-100')
 
 		// --- Styles ---
 		case 'width':

@@ -3,8 +3,8 @@
 
 	let {
 		fill, //
-		contain,
 		cover,
+		contain,
 		scaleDown,
 		...attr
 	} = $props()

@@ -31,5 +31,9 @@
 
 		overflow: hidden;
 		pointer-events: none;
+
+		& > :global(*) {
+			pointer-events: auto;
+		}
 	}
 </style>
