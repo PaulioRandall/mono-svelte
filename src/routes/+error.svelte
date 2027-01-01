@@ -1,16 +1,13 @@
 <script>
 	import { page } from '$app/state'
+	import { Box, H1, P } from '#'
 </script>
 
 <main>
-	<h1>{$page.status}</h1>
-	<p class="center">
-		{$page.error?.message}
-	</p>
+	<Box col pad2>
+		<H1>{page.status}</H1>
+		<P center>
+			{page.error?.message}
+		</P>
+	</Box>
 </main>
-
-<style>
-	.center {
-		text-align: center;
-	}
-</style>

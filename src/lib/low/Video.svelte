@@ -1,6 +1,6 @@
 <script>
-	import Element from './Element.svelte'
-	import MediaSvox from './MediaSvox.svelte'
+	import styler from '../styler.js'
+	import MediaSvox from '../svox/MediaSvox.svelte'
 
 	let {
 		src, //
@@ -8,6 +8,8 @@
 		svox = $bindable(),
 		...attr
 	} = $props()
+
+	let { classes, styles, unknown } = $derived(styler(attr))
 
 	if (!svox) {
 		svox = new MediaSvox()
@@ -19,7 +21,7 @@
 	}
 </script>
 
-<Element {...attr} tag="video" {src} {type} class="mono-video">
+<video class={classes} style={styles} {...unknown}>
 	<source {src} {type} use:setSvox />
 	Unsupported video format '{type}'.
-</Element>
+</video>
